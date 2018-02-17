@@ -5,6 +5,14 @@ This repository is setup using the following GitFlow:
 -`master` branch is protected and requires a code review before any push is approved
 
 -`develop` branch is the default branch and is branched off of `master` 
+>_//check that develop branch is your current branch_   
+git status   
+
+>_//the output should look like this:_   
+On branch develop   
+Your branch is up-to-date with 'origin/develop'.   
+   
+
 
 -branch your `feature` branch from `develop` branch
 >_//check that develop branch is your current branch_   
