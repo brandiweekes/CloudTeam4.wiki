@@ -1,5 +1,7 @@
 The official gRPC tutorial can be found here:
 https://grpc.io/docs/quickstart/csharp.html   
+_Note: the steps created for this wiki follow the gRPC documentation found at the URL listed above._    
+_DO NOT copy the commands from the documentation tutorial because they are actually for Linux and inconsistently write directories (i.e. the documentation uses a / but Windows uses \ between directories)_
 
 # Instructions for compiling .proto files from a Windows PC using Command Prompt   
 
