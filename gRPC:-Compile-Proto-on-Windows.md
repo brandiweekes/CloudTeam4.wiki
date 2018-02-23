@@ -41,12 +41,17 @@ Assuming you don't cURL (skip if you do!):
 Next, in your Command Prompt cURL the gRPC.Tools into this temp_dir directory:   
 > _//verify the curl.exe is in this directory with `dir`_   
 curl.exe -L %curl_url% --insecure --output tmp.zip   
+   
+Go back to the File Explorer where the tmp.zip folder was just created:   
+_//you can do this in the Command Prompt if you choose; I thought just doing it in the File Explorer would be faster than having to look up the needed commands_  
+* extract all files from `tmp.zip`   
+* go into `tmp/tools` & copy `tools` directory  
+* go back to the `/Grpc.Tools.1.9.x` directory and paste the `tools` here
+* If you go back to the `packages` directory, you should be able to navigate this path: `packages\Grpc.Tools.1.9.x\tools\windows_x86`
+* Now, go back to where the tmp directory is and delete the `zip` and `tmp` folders  
+   *its ok to delete the curl.exe because you have the original copy extracted somewhere else! 
 
 ### Commands to generate the gRPC code
-Go back to the File Explorer and delete the tmp directory   
-* its ok to delete the curl.exe because you have the original copy extracted somewhere else!   
-   
-
 To run the command as shown below, you need to go back to the directory with your .proto file   
 Create a new directory that will store the gRPC compiler:   
 > cd ..\\..   
@@ -56,6 +61,4 @@ Run the following command in your Windows Command Prompt:
 > packages\Grpc.Tools.1.9.x\tools\windows_x86\protoc.exe -I. --csharp_out [`TestGrpc`] --grpc_out [`TestGrpc`] [`test`].proto --plugin=protoc-gen-grpc=packages\Grpc.Tools.1.9.x\tools\windows_x86\grpc_csharp_plugin.exe   
 
 * if you choose to run the command below from the current directory **without going back** to the directory with your .proto file, then this _should_ be the command to run:   
->  packages\Grpc.Tools.1.9.x\tools\windows_x86\protoc.exe -I..\.. --csharp_out [`TestGrpc`] --grpc_out [TestGrpc] ..\..[`test`].proto --plugin=protoc-gen-grpc=packages\Grpc.Tools.1.9.x\tools\windows_x86\grpc_csharp_plugin.exe
-
-
+>  packages\Grpc.Tools.1.9.x\tools\windows_x86\protoc.exe -I..\\.. --csharp_out [`TestGrpc`] --grpc_out [TestGrpc] ..\\..[`test`].proto --plugin=protoc-gen-grpc=packages\Grpc.Tools.1.9.x\tools\windows_x86\grpc_csharp_plugin.exe
