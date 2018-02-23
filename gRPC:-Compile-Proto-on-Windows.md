@@ -18,7 +18,7 @@ In the directory of your choice, save your .proto file
 In your Command Prompt:
 Set variables
 > set temp_dir=packages\Grpc.Tools.1.9.x\tmp   
-set curl_url=https://www.nuget.orgapi/v2/package/Grpc.Tools/
+set curl_url=https://www.nuget.org/api/v2/package/Grpc.Tools/
 
 Check that your variables were set   
 > echo %temp_dir%   
