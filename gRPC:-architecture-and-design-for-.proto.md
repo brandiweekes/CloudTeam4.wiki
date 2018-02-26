@@ -1,4 +1,14 @@
-# SUFS .proto Guide
+# SUFS .proto Guide   
+Reference for RPC calls:   
+   * See `Defining the service` : https://grpc.io/docs/tutorials/basic/csharp.html   
+   
+Documentation for usage and style:   
+   * See `Language Guide (proto3)` : https://developers.google.com/protocol-buffers/docs/proto3   
+      * provides information on: creating Message, value types, nested types, updating Messages, and others   
+   * See `Style Guide` : https://developers.google.com/protocol-buffers/docs/style   
+      * "This document provides a style guide for .proto files. By following these conventions, you'll make your protocol buffer message definitions and their corresponding classes consistent and easy to read."   
+   
+
 ## one `.proto` per server: Namenode, Datanode
 A `.proto` contains all `Services` that a server provides   
 * a client of any type should be able to call upon this server through the defined `Services` contained in the `.proto`  
