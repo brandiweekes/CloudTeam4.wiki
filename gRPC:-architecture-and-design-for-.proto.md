@@ -15,8 +15,8 @@ A `.proto` contains all `Services` that a server provides
    
 ## Namenode .proto   
 ### clientUser requests blocks to write data on Datanodes   
-* A simple RPC where the client sends a request to the server using the client object and waits for a response to come back, just like a normal function call.     
-   * _//Example syntax: `rpc GetFeature(Point) returns (Feature) {}`_   
+* A server-side streaming RPC where the client sends a request to the server and gets a stream to read a sequence of messages back. The client reads from the returned stream until there are no more messages.   
+   * _//Example syntax: `rpc GetFeature(Point) returns (stream Feature) {}`_   
    * sends to Namenode: GetBlocksForCreateFile(numBlockReq, fileName, directoryPath)   
    * receives from Namenode: list of {blockID, replicationFactor, {DNids}}   
 ### clientDatanode sends a BlockReport   
